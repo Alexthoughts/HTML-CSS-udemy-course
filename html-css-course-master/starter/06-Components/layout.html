@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App Layout</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        box-sizing: border-box;
+      }
+
+      body {
+        display: grid;
+        grid-template-columns: 50px 1fr 3fr 1fr;
+        grid-template-rows: 50px 1fr;
+        height: 100vh;
+      }
+
+      header {
+        background-color: blueviolet;
+        display: flex;
+        align-items: center;
+        grid-column: 2 / -1;
+        gap: 12px;
+        padding: 0 40px;
+      }
+
+      header button {
+        background-color: rgba(218, 123, 255, 0.318);
+      }
+
+      header button:last-child {
+        background-color: rgb(186, 60, 60);
+        margin-left: auto;
+      }
+
+      nav {
+        grid-row: 1 / -1;
+        background-color: rgba(51, 51, 51);
+        text-align: center;
+        padding-top: 15px;
+      }
+
+      .emails {
+        background-color: rgb(209, 208, 208);
+        padding: 10px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        /*How elements that don't fit into container appear */
+        overflow: auto; /*same as overflow: scroll, but added scrollbar only if necessary*/
+      }
+
+      .email-view {
+        text-align: center;
+        padding-top: 10px;
+      }
+
+      .additional-info {
+        background-color: rgb(209, 208, 208);
+        text-align: center;
+        padding-top: 10px;
+      }
+
+      .email {
+        width: 80%;
+        height: 70px;
+        background-color: rgb(98, 97, 97);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+      }
+
+      button {
+        border: none;
+        color: #fff;
+        font-weight: 700;
+        padding: 5px 12px;
+        cursor: pointer;
+      }
+
+      p {
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      nav p {
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <button>New</button>
+      <button>Reply</button>
+      <button>Forward</button>
+      <button>Mark unread</button>
+      <button>Trash</button>
+    </header>
+    <nav>
+      <p>Nav</p>
+    </nav>
+    <section class="emails">
+      <div class="email">Email 1</div>
+      <div class="email">Email 2</div>
+      <div class="email">Email 3</div>
+      <div class="email">Email 4</div>
+      <div class="email">Email 5</div>
+      <div class="email">Email 6</div>
+      <div class="email">Email 7</div>
+      <div class="email">Email 8</div>
+      <div class="email">Email 9</div>
+      <div class="email">Email 10</div>
+    </section>
+    <section class="email-view">
+      <p>Email view</p>
+    </section>
+    <section class="additional-info">
+      <p>Additional info</p>
+    </section>
+  </body>
+</html>
